@@ -4,8 +4,8 @@ An analysis of my Spotify streaming history (2019 and 2022 to 14 December 2026),
 
 🔗 [Live dashboard](https://public.tableau.com/app/profile/collins.maina/viz/SpotifyListeningSkipsProject/SkipsLoyalty)
 
-![Skips & Loyalty](images/skips_and_loyalty.png)
-![Listening Over Time](images/listening_over_time.png)
+![Skips & Loyalty](skips_and_loyalty.png)
+![Listening Over Time](listening_over_time.png)
 
 ## 1. How did my listening change over time?
 | Year | 2019 | 2022 | 2023 | 2024 | 2025 | 2026* |
