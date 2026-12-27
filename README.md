@@ -30,6 +30,6 @@ Slightly: 61.2% on shuffle vs 59.1% on manual play across all 100,612 music play
 - **Privacy:** dropped `ip_addr`, `ip_addr_decrypted` and `username` before exporting
 
 ## Files
-- `clean_spotify.py`: Python cleaning script
+- `clean_spotify.ipynb`: Python cleaning notebook
 - `cleaned_spotify_history.csv`: cleaned music plays
 - `images/`: dashboard screenshots
